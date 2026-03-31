@@ -1,0 +1,12 @@
+br\ufrn\eaj\tarefas\FundamentosHttpController.class
+br\ufrn\eaj\tarefas\TarefasController.class
+br\ufrn\eaj\tarefas\TarefaRepository.class
+br\ufrn\eaj\tarefas\SistemaTarefasApplication.class
+br\ufrn\eaj\tarefas\Tarefa.class
+br\ufrn\eaj\tarefas\TarefaHtmlView.class
+br\ufrn\eaj\tarefas\SecurityConfig.class
+br\ufrn\eaj\tarefas\AutenticacaoFilter.class
+br\ufrn\eaj\tarefas\TarefaService.class
+br\ufrn\eaj\tarefas\PreferenciasController.class
+br\ufrn\eaj\tarefas\AuthService.class
+br\ufrn\eaj\tarefas\LoginController.class
